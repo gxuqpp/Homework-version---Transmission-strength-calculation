@@ -1,0 +1,1 @@
+# Homework-version---Transmission-strength-calculation
